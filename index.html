@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Sign In</title>
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2026.3.1/core.css" />
+
+    <script type="module" src="https://pyscript.net/releases/2026.3.1/core.js"></script>
+
+    <title></title>
+
+    <py-config>
+
+        packages = ['numpy', 'matplotlib']
+
+    </py-config>
+
+    <style>
+
+        body {
+
+            background-image: linear-gradient(#323232, #00000000); background-repeat: no-repeat; background-size: cover;
+
+        }
+
+        .bck {
+
+            background-color: rgba(255, 255, 255, 0.5);
+
+            padding: 20px;
+
+            border-radius: 5px;
+
+            width: 800px;
+
+        }
+
+        .bck2 {
+
+            background-color: rgb(0, 0, 0, 0.5);
+
+            padding: 20px;
+
+            border-radius: 5px;
+
+            text-align: center;
+
+        }
+
+        #graph-container {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            margin-top: 30px;
+
+            width: 100%;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="container mt-4"> 
+    
+    <script type="py" src="Main.py"></script>
+
+    <br><br><br>
+
+    <center>
+
+        <div class="container mt-4" style="width: 750px;">
+
+            <div class="bck2">
+
+                <center>
+
+                    <div class="bck" style="width: 670px;">
+
+                        <h1 class="text-white">Attendance Tracker</h1>
+
+                        <br>
+
+                        <h5 class="text-white">Enter attendance information for for the week. This website uses a linegraph to track how many absentees have been absent.</h5>
+
+                    </div>
+
+                </center>   
+
+                <br><br>
+
+                <label for="days" class="form-label text-white">Choose a day:</label>
+
+                <br>
+
+                <select id="days" class="form-select" aria-label="Default select example"> 
+                    
+                    <option value="none" disabled selected hidden>Select a day</option>
+
+                    <option value="0">Monday</option>
+
+                    <option value="1">Tuesday</option>
+
+                    <option value="2">Wednesday</option>
+
+                    <option value="3">Thursday</option>
+
+                    <option value="4">Friday</option>
+
+                    <option value="5">Saturday</option>
+
+                    <option value="6">Sunday</option>
+
+                </select>
+
+                <br><br>
+
+                <form> 
+
+                    <div class="mb-3">
+
+                        <label for="Absent" class="form-label text-white">Absent</label>
+
+                        <input type="number" class="form-control" id="Absent" placeholder="Enter the number of absences">
+
+                    </div>
+
+                </form>
+
+                <button type="submit" class="btn btn-primary" py-click="submit">Submit</button>
+
+                <div id="output" class="mt-3 text-white"></div>
+
+            </div>
+
+            <div id="graph-container" class="mt-4"></div>
+
+            <br><br>
+
+        </div>
+
+    </center>
+
+</body>
+
+</html>
